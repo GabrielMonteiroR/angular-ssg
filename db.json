@@ -1,0 +1,304 @@
+{
+  "products": [
+    {
+        "id": 1,
+        "name": "Wireless Mouse",
+        "price": 25.99,
+        "inStock": true
+    },
+    {
+        "id": 2,
+        "name": "Bluetooth Keyboard",
+        "price": 45.00,
+        "inStock": false
+    },
+    {
+        "id": 3,
+        "name": "HD Monitor",
+        "price": 150.75,
+        "inStock": true
+    },
+    {
+        "id": 4,
+        "name": "USB-C Cable",
+        "price": 12.99,
+        "inStock": true
+    },
+    {
+        "id": 5,
+        "name": "Wireless Charger",
+        "price": 35.50,
+        "inStock": true
+    },
+    {
+        "id": 6,
+        "name": "Laptop Stand",
+        "price": 29.99,
+        "inStock": false
+    },
+    {
+        "id": 7,
+        "name": "External SSD 1TB",
+        "price": 89.99,
+        "inStock": true
+    },
+    {
+        "id": 8,
+        "name": "USB Hub",
+        "price": 19.99,
+        "inStock": true
+    },
+    {
+        "id": 9,
+        "name": "Webcam 1080p",
+        "price": 55.00,
+        "inStock": false
+    },
+    {
+        "id": 10,
+        "name": "Desk Lamp LED",
+        "price": 32.00,
+        "inStock": true
+    },
+    {
+        "id": 11,
+        "name": "Phone Stand",
+        "price": 15.99,
+        "inStock": true
+    },
+    {
+        "id": 12,
+        "name": "HDMI Cable",
+        "price": 9.99,
+        "inStock": true
+    },
+    {
+        "id": 13,
+        "name": "Screen Protector",
+        "price": 7.50,
+        "inStock": false
+    },
+    {
+        "id": 14,
+        "name": "Cooling Pad",
+        "price": 38.99,
+        "inStock": true
+    },
+    {
+        "id": 15,
+        "name": "Mechanical Keyboard",
+        "price": 79.99,
+        "inStock": true
+    },
+    {
+        "id": 16,
+        "name": "Gaming Mouse Pad",
+        "price": 22.50,
+        "inStock": false
+    },
+    {
+        "id": 17,
+        "name": "USB 3.0 Flash Drive 64GB",
+        "price": 18.99,
+        "inStock": true
+    },
+    {
+        "id": 18,
+        "name": "Portable Speaker",
+        "price": 48.00,
+        "inStock": true
+    },
+    {
+        "id": 19,
+        "name": "Headphone Stand",
+        "price": 14.99,
+        "inStock": false
+    },
+    {
+        "id": 20,
+        "name": "Cable Organizer",
+        "price": 11.50,
+        "inStock": true
+    },
+    {
+        "id": 21,
+        "name": "Wireless Earbuds",
+        "price": 65.00,
+        "inStock": true
+    },
+    {
+        "id": 22,
+        "name": "Screen Cleaner",
+        "price": 8.99,
+        "inStock": false
+    },
+    {
+        "id": 23,
+        "name": "USB-A Hub 7-Port",
+        "price": 27.99,
+        "inStock": true
+    },
+    {
+        "id": 24,
+        "name": "Desk Organizer",
+        "price": 24.00,
+        "inStock": true
+    },
+    {
+        "id": 25,
+        "name": "Phone Case",
+        "price": 16.50,
+        "inStock": false
+    },
+    {
+        "id": 26,
+        "name": "Keyboard Wrist Rest",
+        "price": 19.99,
+        "inStock": true
+    },
+    {
+        "id": 27,
+        "name": "Monitor Light Bar",
+        "price": 99.99,
+        "inStock": true
+    },
+    {
+        "id": 28,
+        "name": "Mousepad with Wrist Rest",
+        "price": 25.50,
+        "inStock": false
+    },
+    {
+        "id": 29,
+        "name": "USB Type-C Hub",
+        "price": 42.00,
+        "inStock": true
+    },
+    {
+        "id": 30,
+        "name": "Desk Mat",
+        "price": 35.99,
+        "inStock": true
+    },
+    {
+        "id": 31,
+        "name": "Phone Charger 65W",
+        "price": 29.99,
+        "inStock": false
+    },
+    {
+        "id": 32,
+        "name": "Thunderbolt Cable",
+        "price": 39.99,
+        "inStock": true
+    },
+    {
+        "id": 33,
+        "name": "DisplayPort Cable",
+        "price": 17.99,
+        "inStock": true
+    },
+    {
+        "id": 34,
+        "name": "USB-C Multiport Adapter",
+        "price": 58.00,
+        "inStock": false
+    },
+    {
+        "id": 35,
+        "name": "Laptop Cooling Fan",
+        "price": 31.50,
+        "inStock": true
+    },
+    {
+        "id": 36,
+        "name": "Portable Monitor 15.6\"",
+        "price": 199.99,
+        "inStock": true
+    },
+    {
+        "id": 37,
+        "name": "Bluetooth Mouse",
+        "price": 34.99,
+        "inStock": false
+    },
+    {
+        "id": 38,
+        "name": "USB Audio Interface",
+        "price": 85.00,
+        "inStock": true
+    },
+    {
+        "id": 39,
+        "name": "VGA Cable",
+        "price": 10.50,
+        "inStock": true
+    },
+    {
+        "id": 40,
+        "name": "Power Bank 20000mAh",
+        "price": 44.99,
+        "inStock": false
+    },
+    {
+        "id": 41,
+        "name": "Laptop Sleeve 15\"",
+        "price": 26.00,
+        "inStock": true
+    },
+    {
+        "id": 42,
+        "name": "Wireless Charging Pad",
+        "price": 28.50,
+        "inStock": true
+    },
+    {
+        "id": 43,
+        "name": "Docking Station",
+        "price": 119.99,
+        "inStock": false
+    },
+    {
+        "id": 44,
+        "name": "Memory Card Reader",
+        "price": 13.99,
+        "inStock": true
+    },
+    {
+        "id": 45,
+        "name": "USB Microphone",
+        "price": 52.00,
+        "inStock": true
+    },
+    {
+        "id": 46,
+        "name": "Laptop Lock",
+        "price": 21.50,
+        "inStock": false
+    },
+    {
+        "id": 47,
+        "name": "HDMI Switch",
+        "price": 23.99,
+        "inStock": true
+    },
+    {
+        "id": 48,
+        "name": "Surge Protector",
+        "price": 32.99,
+        "inStock": true
+    },
+    {
+        "id": 49,
+        "name": "Cable Management Box",
+        "price": 20.00,
+        "inStock": false
+    },
+    {
+        "id": 50,
+        "name": "Wireless Keyboard and Mouse Set",
+        "price": 67.50,
+        "inStock": true
+    }
+  ]
+}

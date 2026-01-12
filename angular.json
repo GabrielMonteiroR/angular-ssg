@@ -32,7 +32,7 @@
               "discoverRoutes": true,
               "routesFile": "src/routes.txt"
             },
-            "outputMode": "server",
+            "outputMode": "static",
             "ssr": {
               "entry": "src/server.ts"
             }

@@ -4,5 +4,5 @@ import { DetailPage } from './pages/detail.page/detail.page';
 
 export const routes: Routes = [
 {path: '', component: HomePage},
-{path: ':id', component: DetailPage}
+// {path: ':id', component: DetailPage}
 ];

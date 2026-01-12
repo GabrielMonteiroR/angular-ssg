@@ -1,0 +1,7 @@
+@let product = product$ | async;
+
+@if(product) {
+<app-product-detail [product]="product"></app-product-detail>
+} @else {
+    <p>loading product...</p>
+}

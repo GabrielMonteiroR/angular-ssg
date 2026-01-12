@@ -14,6 +14,6 @@ export class ProductDetailComponent {
   selectedProductId = output<number>();
 
   onSelectProduct() {
-    this.selectedProductId.emit(this.product().id);
+    this.selectedProductId.emit(this.product()!.id);
   }
 }

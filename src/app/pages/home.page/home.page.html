@@ -1,0 +1,5 @@
+@let products = productsList$ | async;
+
+@if(products) {
+    <app-product-list [products]="products"></app-product-list>
+}

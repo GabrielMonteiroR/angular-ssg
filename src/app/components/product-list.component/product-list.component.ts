@@ -1,18 +1,15 @@
-import { Component, inject } from '@angular/core';
+import { Component, input } from '@angular/core';
 import { ProductDetailComponent } from "../product-detail.component/product-detail.component";
-import { ProductsService } from '../../services/products.service';
-import { AsyncPipe } from '@angular/common';
+import { Product } from '../../interfaces/Product';
 
 @Component({
-  selector: 'app-product-list.component',
-  imports: [ProductDetailComponent, AsyncPipe],
+  selector: 'app-product-list',
+  imports: [ProductDetailComponent],
   templateUrl: './product-list.component.html',
   styleUrl: './product-list.component.css',
 })
 export class ProductListComponent {
-  productsService = inject(ProductsService);
-
-  products = this.productsService.getProducts();
+  products = input<Product[] | null>(null);
 
 
 }
